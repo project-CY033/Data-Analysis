@@ -98,7 +98,19 @@ Excel uses these four operators for basic arithmetic:
 
 ---
 
-<div style="display: flex; justify-content: space-between; align-items: center;">
-  <a href="./03. Excel Overview.md" style="padding: 10px 18px; background-color: #217346; color: #ffffff; text-decoration: none; border-radius: 5px; font-weight: bold;">← Previous</a>
-  <a href="./05. Excel Ranges.md" style="padding: 10px 18px; background-color: #217346; color: #ffffff; text-decoration: none; border-radius: 5px; font-weight: bold;">Excel Ranges →</a>
-</div>
+
+---
+<table width="100%">
+  <tr>
+    <td align="left" width="50%">
+      <a href="./03. Excel Overview.md">
+        <img src="https://img.shields.io/badge/%E2%86%90%20Previous-blue?style=for-the-badge" alt="Previous" />
+      </a>
+    </td>
+    <td align="right" width="50%">
+      <a href="./05. Excel Ranges.md">
+        <img src="https://img.shields.io/badge/Excel%20Fill%20%E2%86%92-green?style=for-the-badge" alt="Excel Ranges →" />
+      </a>
+    </td>
+  </tr>
+</table>
